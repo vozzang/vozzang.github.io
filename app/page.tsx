@@ -16,6 +16,16 @@ export default function Home() {
           DSR 계산기<br />
           중도상환 계산기
         </a>
+        <a href="/act-rpg" className="flex items-center gap-2">
+          <Image
+            className="w-[100px]"
+            src="/app-icons/act-rpg.svg"
+            alt="Next.js logo"
+            width={100}
+            height={100}
+          />
+          4인 협동 액션 RPG 게임
+        </a>
         <a href="https://rhea-404523.web.app" className="flex items-center gap-2">
           <Image
             className="w-[100px]"
